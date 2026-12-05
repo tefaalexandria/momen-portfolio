@@ -20,7 +20,7 @@
   },
   "en": {
     "nav": {
-      "brand": "Mo'men Tawfik",
+      "brand": "Momen Tawfik",
       "cta": {
         "label": "Start a project",
         "href": "mailto:mtiifa@pm.me?subject=Project%20inquiry"
@@ -170,8 +170,7 @@
         "lead": "Selected ",
         "mark": "work"
       },
-      "intro": "Real projects only. Add them from the editing panel and they appear here.",
-      "items": []
+      "intro": "Real projects only. Add them from the editing panel and they appear here."
     },
     "toolkit": {
       "kicker": "Toolkit",
@@ -435,8 +434,7 @@
         "lead": "مختارات من ",
         "mark": "الشغل"
       },
-      "intro": "مشاريع حقيقية بس. ضيفها من لوحة التعديل وهتظهر هنا.",
-      "items": []
+      "intro": "مشاريع حقيقية بس. ضيفها من لوحة التعديل وهتظهر هنا."
     },
     "toolkit": {
       "kicker": "الأدوات",
