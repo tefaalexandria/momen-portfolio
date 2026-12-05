@@ -1,225 +1,687 @@
 media:
   input: images
   output: /images
-
 content:
-  - name: site
-    label: Site content
-    type: file
-    path: content.json
+- name: site
+  label: Site content
+  type: file
+  path: content.json
+  fields:
+  - name: theme
+    label: Colors and style
+    type: object
     fields:
-      - name: theme
-        label: Colors and style
+    - name: accent
+      label: Accent color (hex)
+      type: string
+    - name: accentDeep
+      label: Accent dark (hex)
+      type: string
+    - name: accentSoft
+      label: Accent light (hex)
+      type: string
+    - name: highlight
+      label: Highlighted word color (hex)
+      type: string
+    - name: background
+      label: Page background (hex)
+      type: string
+    - name: radius
+      label: Card corner radius (e.g. 28px)
+      type: string
+  - name: layout
+    label: Section order
+    type: object
+    fields:
+    - name: sectionOrder
+      label: Order of the page sections (ids)
+      type: string
+      list: true
+  - name: en
+    label: English content
+    type: object
+    fields:
+    - name: nav
+      label: EN — Navigation bar
+      type: object
+      fields:
+      - name: brand
+        label: Brand name
+        type: string
+      - name: cta
+        label: Top button
         type: object
         fields:
-          - { name: accent, label: Accent color (hex), type: string, default: '#2f6bff' }
-          - { name: accentDeep, label: Accent dark (hex), type: string, default: '#1c3fb8' }
-          - { name: accentSoft, label: Accent light (hex), type: string, default: '#e9efff' }
-          - { name: highlight, label: Highlighted word color (hex), type: string, default: '#efeaff' }
-          - { name: background, label: Page background (hex), type: string, default: '#f6f6f7' }
-          - { name: radius, label: Card corner radius (e.g. 28px), type: string, default: '28px' }
-
-      - name: layout
-        label: Section order
+        - name: label
+          label: Text
+          type: string
+        - name: href
+          label: Link
+          type: string
+      - name: links
+        label: Menu links
+        type: object
+        list: true
+        fields:
+        - name: label
+          label: Text
+          type: string
+        - name: href
+          label: Link
+          type: string
+    - name: hero
+      label: EN — Hero (top of page)
+      type: object
+      fields:
+      - name: status
+        label: Status pill
+        type: string
+      - name: title
+        label: Headline
         type: object
         fields:
-          - name: sectionOrder
-            label: Order of the page sections (ids)
-            type: string
-            list: true
-
-      - name: nav
-        label: Navigation bar
+        - name: lead
+          label: Text before the highlighted word
+          type: string
+        - name: mark
+          label: Highlighted word
+          type: string
+        - name: tail
+          label: Text after the highlighted word
+          type: string
+      - name: sub
+        label: Paragraph
+        type: text
+      - name: primary
+        label: Main button
         type: object
         fields:
-          - { name: brand, label: Brand name, type: string }
-          - name: cta
-            label: Top button
-            type: object
-            fields:
-              - { name: label, label: Button text, type: string }
-              - { name: href, label: Button link, type: string }
-
-      - name: hero
-        label: Hero (top of page)
+        - name: label
+          label: Text
+          type: string
+        - name: href
+          label: Link
+          type: string
+      - name: secondary
+        label: Second button
         type: object
         fields:
-          - { name: status, label: Status pill, type: string }
-          - name: title
-            label: Main headline
-            type: object
-            fields:
-              - { name: lead, label: Text before the highlighted word, type: string }
-              - { name: mark, label: Highlighted word, type: string }
-              - { name: tail, label: Text after the highlighted word, type: string }
-          - { name: sub, label: Paragraph under the headline, type: text }
-          - name: primary
-            label: Main button
-            type: object
-            fields:
-              - { name: label, label: Button text, type: string }
-              - { name: href, label: Button link, type: string }
-          - name: secondary
-            label: Second button
-            type: object
-            fields:
-              - { name: label, label: Button text, type: string }
-              - { name: href, label: Button link, type: string }
-          - { name: chips, label: Capability chips, type: string, list: true }
-          - name: tiles
-            label: Three cards under the hero
-            type: object
-            list: true
-            fields:
-              - { name: title, label: Title, type: string }
-              - { name: text, label: Text, type: string }
-
-      - name: about
-        label: About section
+        - name: label
+          label: Text
+          type: string
+        - name: href
+          label: Link
+          type: string
+      - name: chips
+        label: Chips
+        type: string
+        list: true
+      - name: tiles
+        label: Feature tiles
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Headline
+          type: string
+        - name: text
+          label: Text
+          type: string
+    - name: about
+      label: EN — About section
+      type: object
+      fields:
+      - name: title
+        label: Headline
         type: object
         fields:
-          - name: title
-            label: Heading
-            type: object
-            fields:
-              - { name: lead, label: Text before the highlighted word, type: string }
-              - { name: mark, label: Highlighted word, type: string }
-          - { name: paragraphs, label: Paragraphs, type: text, list: true }
-          - name: facts
-            label: Quick facts
-            type: object
-            list: true
-            fields:
-              - { name: k, label: Label, type: string }
-              - { name: v, label: Value, type: string }
-
-      - name: services
-        label: Services
+        - name: lead
+          label: Text before the highlighted word
+          type: string
+        - name: mark
+          label: Highlighted word
+          type: string
+      - name: paragraphs
+        label: Paragraphs
+        type: string
+        list: true
+      - name: facts
+        label: Facts table
+        type: object
+        list: true
+        fields:
+        - name: k
+          label: k
+          type: string
+        - name: v
+          label: v
+          type: string
+    - name: services
+      label: EN — Services
+      type: object
+      fields:
+      - name: kicker
+        label: Small label above title
+        type: string
+      - name: title
+        label: Headline
         type: object
         fields:
-          - { name: kicker, label: Small label, type: string }
-          - name: title
-            label: Heading
-            type: object
-            fields:
-              - { name: lead, label: Text before the highlighted word, type: string }
-              - { name: mark, label: Highlighted word, type: string }
-          - { name: intro, label: Intro text, type: text }
-          - name: items
-            label: Service blocks
-            type: object
-            list: true
-            fields:
-              - { name: tag, label: Small tag (e.g. 01 — Build), type: string }
-              - { name: title, label: Title, type: string }
-              - { name: text, label: Text, type: text }
-              - { name: bullets, label: Bullet points, type: string, list: true }
-
-      - name: projects
-        label: Work / projects
+        - name: lead
+          label: Text before the highlighted word
+          type: string
+        - name: mark
+          label: Highlighted word
+          type: string
+      - name: intro
+        label: Intro paragraph
+        type: text
+      - name: items
+        label: Items
+        type: object
+        list: true
+        fields:
+        - name: tag
+          label: tag
+          type: string
+        - name: title
+          label: Headline
+          type: string
+        - name: text
+          label: Text
+          type: text
+        - name: bullets
+          label: bullets
+          type: string
+          list: true
+    - name: projects
+      label: EN — Projects
+      type: object
+      fields:
+      - name: enabled
+        label: Show this section
+        type: boolean
+      - name: kicker
+        label: Small label above title
+        type: string
+      - name: title
+        label: Headline
         type: object
         fields:
-          - { name: enabled, label: Show this section, type: boolean, default: true }
-          - { name: kicker, label: Small label, type: string }
-          - name: title
-            label: Heading
-            type: object
-            fields:
-              - { name: lead, label: Text before the highlighted word, type: string }
-              - { name: mark, label: Highlighted word, type: string }
-          - { name: intro, label: Intro text, type: text }
-          - name: items
-            label: Projects
-            type: object
-            list: true
-            fields:
-              - { name: title, label: Project name, type: string }
-              - { name: text, label: Short description, type: text }
-              - { name: image, label: Screenshot or image, type: image }
-              - { name: link, label: Link to the project, type: string }
-              - { name: tags, label: Tags (e.g. Next.js, API), type: string, list: true }
-
-      - name: toolkit
-        label: Toolkit
+        - name: lead
+          label: Text before the highlighted word
+          type: string
+        - name: mark
+          label: Highlighted word
+          type: string
+      - name: intro
+        label: Intro paragraph
+        type: string
+      - name: items
+        label: Items
+        type: string
+        list: true
+    - name: toolkit
+      label: EN — Toolkit
+      type: object
+      fields:
+      - name: kicker
+        label: Small label above title
+        type: string
+      - name: title
+        label: Headline
         type: object
         fields:
-          - { name: kicker, label: Small label, type: string }
-          - name: title
-            label: Heading
-            type: object
-            fields:
-              - { name: lead, label: Text before the highlighted word, type: string }
-              - { name: mark, label: Highlighted word, type: string }
-          - { name: intro, label: Intro text, type: text }
-          - name: groups
-            label: Groups
-            type: object
-            list: true
-            fields:
-              - { name: title, label: Group title, type: string }
-              - { name: hint, label: Group subtitle, type: string }
-              - { name: chips, label: Skills, type: string, list: true }
-
-      - name: openTo
-        label: Open to
+        - name: lead
+          label: Text before the highlighted word
+          type: string
+        - name: mark
+          label: Highlighted word
+          type: string
+      - name: intro
+        label: Intro paragraph
+        type: string
+      - name: groups
+        label: Groups
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Headline
+          type: string
+        - name: hint
+          label: Hint line
+          type: string
+        - name: chips
+          label: Chips
+          type: string
+          list: true
+    - name: openTo
+      label: EN — Open to
+      type: object
+      fields:
+      - name: kicker
+        label: Small label above title
+        type: string
+      - name: title
+        label: Headline
         type: object
         fields:
-          - { name: kicker, label: Small label, type: string }
-          - name: title
-            label: Heading
-            type: object
-            fields:
-              - { name: lead, label: Text before the highlighted word, type: string }
-              - { name: mark, label: Highlighted word, type: string }
-          - { name: intro, label: Intro text, type: text }
-          - { name: items, label: Items, type: string, list: true }
-
-      - name: process
-        label: How I work
+        - name: lead
+          label: Text before the highlighted word
+          type: string
+        - name: mark
+          label: Highlighted word
+          type: string
+      - name: intro
+        label: Intro paragraph
+        type: string
+      - name: items
+        label: Items
+        type: string
+        list: true
+    - name: process
+      label: EN — How I work
+      type: object
+      fields:
+      - name: kicker
+        label: Small label above title
+        type: string
+      - name: title
+        label: Headline
         type: object
         fields:
-          - { name: kicker, label: Small label, type: string }
-          - name: title
-            label: Heading
-            type: object
-            fields:
-              - { name: lead, label: Text before the highlighted word, type: string }
-              - { name: mark, label: Highlighted word, type: string }
-          - { name: intro, label: Intro text, type: text }
-          - name: steps
-            label: Steps
-            type: object
-            list: true
-            fields:
-              - { name: title, label: Step title, type: string }
-              - { name: text, label: Step text, type: text }
-
-      - name: contact
-        label: Contact
+        - name: lead
+          label: Text before the highlighted word
+          type: string
+        - name: mark
+          label: Highlighted word
+          type: string
+      - name: intro
+        label: Intro paragraph
+        type: string
+      - name: steps
+        label: Steps
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Headline
+          type: string
+        - name: text
+          label: Text
+          type: string
+    - name: contact
+      label: EN — Contact
+      type: object
+      fields:
+      - name: kicker
+        label: Small label above title
+        type: string
+      - name: title
+        label: Headline
         type: object
         fields:
-          - { name: kicker, label: Small label, type: string }
-          - name: title
-            label: Heading
-            type: object
-            fields:
-              - { name: lead, label: Text before the highlighted word, type: string }
-              - { name: mark, label: Highlighted word, type: string }
-          - { name: text, label: Text, type: text }
-          - { name: email, label: Email address, type: string }
-          - { name: whatsapp, label: WhatsApp link, type: string }
-          - { name: telegram, label: Telegram link, type: string }
-          - name: socials
-            label: Social links
-            type: object
-            list: true
-            fields:
-              - { name: label, label: Label, type: string }
-              - { name: href, label: Link, type: string }
-
-      - name: footer
-        label: Footer
+        - name: lead
+          label: Text before the highlighted word
+          type: string
+        - name: mark
+          label: Highlighted word
+          type: string
+      - name: text
+        label: Text
+        type: text
+      - name: email
+        label: Email
+        type: string
+      - name: whatsapp
+        label: WhatsApp link
+        type: string
+      - name: telegram
+        label: Telegram link
+        type: string
+      - name: socials
+        label: Social links
+        type: object
+        list: true
+        fields:
+        - name: label
+          label: Text
+          type: string
+        - name: href
+          label: Link
+          type: string
+    - name: footer
+      label: EN — Footer
+      type: object
+      fields:
+      - name: left
+        label: Footer left text
+        type: string
+      - name: right
+        label: Footer right text
+        type: string
+  - name: ar
+    label: المحتوى العربي
+    type: object
+    fields:
+    - name: nav
+      label: AR — Navigation bar
+      type: object
+      fields:
+      - name: brand
+        label: Brand name
+        type: string
+      - name: links
+        label: Menu links
+        type: object
+        list: true
+        fields:
+        - name: label
+          label: Text
+          type: string
+        - name: href
+          label: Link
+          type: string
+      - name: cta
+        label: Top button
         type: object
         fields:
-          - { name: left, label: Left text, type: string }
-          - { name: right, label: Right text, type: string }
+        - name: label
+          label: Text
+          type: string
+        - name: href
+          label: Link
+          type: string
+    - name: hero
+      label: AR — Hero (top of page)
+      type: object
+      fields:
+      - name: status
+        label: Status pill
+        type: string
+      - name: title
+        label: Headline
+        type: object
+        fields:
+        - name: lead
+          label: Text before the highlighted word
+          type: string
+        - name: mark
+          label: Highlighted word
+          type: string
+        - name: tail
+          label: Text after the highlighted word
+          type: string
+      - name: sub
+        label: Paragraph
+        type: text
+      - name: primary
+        label: Main button
+        type: object
+        fields:
+        - name: label
+          label: Text
+          type: string
+        - name: href
+          label: Link
+          type: string
+      - name: secondary
+        label: Second button
+        type: object
+        fields:
+        - name: label
+          label: Text
+          type: string
+        - name: href
+          label: Link
+          type: string
+      - name: chips
+        label: Chips
+        type: string
+        list: true
+      - name: tiles
+        label: Feature tiles
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Headline
+          type: string
+        - name: text
+          label: Text
+          type: string
+    - name: about
+      label: AR — About section
+      type: object
+      fields:
+      - name: title
+        label: Headline
+        type: object
+        fields:
+        - name: lead
+          label: Text before the highlighted word
+          type: string
+        - name: mark
+          label: Highlighted word
+          type: string
+      - name: paragraphs
+        label: Paragraphs
+        type: string
+        list: true
+      - name: facts
+        label: Facts table
+        type: object
+        list: true
+        fields:
+        - name: k
+          label: k
+          type: string
+        - name: v
+          label: v
+          type: string
+    - name: services
+      label: AR — Services
+      type: object
+      fields:
+      - name: kicker
+        label: Small label above title
+        type: string
+      - name: title
+        label: Headline
+        type: object
+        fields:
+        - name: lead
+          label: Text before the highlighted word
+          type: string
+        - name: mark
+          label: Highlighted word
+          type: string
+      - name: intro
+        label: Intro paragraph
+        type: string
+      - name: items
+        label: Items
+        type: object
+        list: true
+        fields:
+        - name: tag
+          label: tag
+          type: string
+        - name: title
+          label: Headline
+          type: string
+        - name: text
+          label: Text
+          type: text
+        - name: bullets
+          label: bullets
+          type: string
+          list: true
+    - name: projects
+      label: AR — Projects
+      type: object
+      fields:
+      - name: enabled
+        label: Show this section
+        type: boolean
+      - name: kicker
+        label: Small label above title
+        type: string
+      - name: title
+        label: Headline
+        type: object
+        fields:
+        - name: lead
+          label: Text before the highlighted word
+          type: string
+        - name: mark
+          label: Highlighted word
+          type: string
+      - name: intro
+        label: Intro paragraph
+        type: string
+      - name: items
+        label: Items
+        type: string
+        list: true
+    - name: toolkit
+      label: AR — Toolkit
+      type: object
+      fields:
+      - name: kicker
+        label: Small label above title
+        type: string
+      - name: title
+        label: Headline
+        type: object
+        fields:
+        - name: lead
+          label: Text before the highlighted word
+          type: string
+        - name: mark
+          label: Highlighted word
+          type: string
+      - name: intro
+        label: Intro paragraph
+        type: string
+      - name: groups
+        label: Groups
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Headline
+          type: string
+        - name: hint
+          label: Hint line
+          type: string
+        - name: chips
+          label: Chips
+          type: string
+          list: true
+    - name: openTo
+      label: AR — Open to
+      type: object
+      fields:
+      - name: kicker
+        label: Small label above title
+        type: string
+      - name: title
+        label: Headline
+        type: object
+        fields:
+        - name: lead
+          label: Text before the highlighted word
+          type: string
+        - name: mark
+          label: Highlighted word
+          type: string
+      - name: intro
+        label: Intro paragraph
+        type: string
+      - name: items
+        label: Items
+        type: string
+        list: true
+    - name: process
+      label: AR — How I work
+      type: object
+      fields:
+      - name: kicker
+        label: Small label above title
+        type: string
+      - name: title
+        label: Headline
+        type: object
+        fields:
+        - name: lead
+          label: Text before the highlighted word
+          type: string
+        - name: mark
+          label: Highlighted word
+          type: string
+      - name: intro
+        label: Intro paragraph
+        type: string
+      - name: steps
+        label: Steps
+        type: object
+        list: true
+        fields:
+        - name: title
+          label: Headline
+          type: string
+        - name: text
+          label: Text
+          type: string
+    - name: contact
+      label: AR — Contact
+      type: object
+      fields:
+      - name: kicker
+        label: Small label above title
+        type: string
+      - name: title
+        label: Headline
+        type: object
+        fields:
+        - name: lead
+          label: Text before the highlighted word
+          type: string
+        - name: mark
+          label: Highlighted word
+          type: string
+      - name: text
+        label: Text
+        type: text
+      - name: email
+        label: Email
+        type: string
+      - name: whatsapp
+        label: WhatsApp link
+        type: string
+      - name: telegram
+        label: Telegram link
+        type: string
+      - name: socials
+        label: Social links
+        type: object
+        list: true
+        fields:
+        - name: label
+          label: Text
+          type: string
+        - name: href
+          label: Link
+          type: string
+    - name: footer
+      label: AR — Footer
+      type: object
+      fields:
+      - name: left
+        label: Footer left text
+        type: string
+      - name: right
+        label: Footer right text
+        type: string
