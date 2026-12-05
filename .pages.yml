@@ -26,6 +26,12 @@ content:
     - name: background
       label: Page background (hex)
       type: string
+    - name: ink
+      label: Text color (hex)
+      type: string
+    - name: ink2
+      label: Secondary text color (hex)
+      type: string
     - name: radius
       label: Card corner radius (e.g. 28px)
       type: string
@@ -685,3 +691,18 @@ content:
       - name: right
         label: Footer right text
         type: string
+
+  - name: brand
+    label: Brand mark / اللوجو
+    type: object
+    fields:
+    - name: image
+      label: Logo mark file (SVG or PNG)
+      type: image
+      options:
+        path: images
+    - name: favicon
+      label: Favicon file (SVG)
+      type: image
+      options:
+        path: images
