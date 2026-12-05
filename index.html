@@ -747,6 +747,19 @@
           if(soc&&c.contact.socials){soc.innerHTML=c.contact.socials.map(function(s){return '<li><a href="'+esc(s.href)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+'</a></li>';}).join('');}
         }
       }
+      if(c.theme){
+        var root=document.documentElement.style;
+        if(c.theme.accent)root.setProperty('--blue',c.theme.accent);
+        if(c.theme.accentDeep)root.setProperty('--blue-deep',c.theme.accentDeep);
+        if(c.theme.accentSoft)root.setProperty('--blue-soft',c.theme.accentSoft);
+        if(c.theme.highlight)root.setProperty('--violet-soft',c.theme.highlight);
+        if(c.theme.background)root.setProperty('--bg',c.theme.background);
+        if(c.theme.radius)root.setProperty('--r-lg',c.theme.radius);
+      }
+      if(c.layout&&c.layout.sectionOrder&&c.layout.sectionOrder.length){
+        var mainEl=document.getElementById('main');
+        if(mainEl)c.layout.sectionOrder.forEach(function(id){var el=document.getElementById(id);if(el)mainEl.appendChild(el);});
+      }
       if(c.footer){
         var f=document.querySelectorAll('.foot span');
         if(f[0])txt(f[0],c.footer.left);
