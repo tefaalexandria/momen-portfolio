@@ -1,9 +1,9 @@
 {
   "theme": {
-    "accent": "#2f6bff",
-    "accentDeep": "#1c3fb8",
-    "accentSoft": "#e9efff",
-    "highlight": "#efeaff",
+    "accent": "#6b21c8",
+    "accentDeep": "#3f1078",
+    "accentSoft": "#f2eaff",
+    "highlight": "#fbeecd",
     "background": "#f6f6f7",
     "radius": "28px"
   },
@@ -18,242 +18,534 @@
       "contact"
     ]
   },
-  "nav": {
-    "brand": "Mo'men Tawfik",
-    "cta": {
-      "label": "Start a project",
-      "href": "mailto:mtiifa@pm.me?subject=Project%20inquiry"
-    }
-  },
-  "hero": {
-    "status": "Available for freelance work",
-    "title": {
-      "lead": "I build web apps that ",
-      "mark": "work",
-      "tail": ", and the marketing that makes them matter."
+  "en": {
+    "nav": {
+      "brand": "Mo'men Tawfik",
+      "cta": {
+        "label": "Start a project",
+        "href": "mailto:mtiifa@pm.me?subject=Project%20inquiry"
+      },
+      "links": [
+        {
+          "label": "About",
+          "href": "#about"
+        },
+        {
+          "label": "Services",
+          "href": "#services"
+        },
+        {
+          "label": "Toolkit",
+          "href": "#toolkit"
+        },
+        {
+          "label": "Process",
+          "href": "#process"
+        },
+        {
+          "label": "Contact",
+          "href": "#contact"
+        }
+      ]
     },
-    "sub": "I'm Mo'men, a full-stack developer in Alexandria, Egypt. I take a product from a rough idea to a working web application, then put it in front of the people who should be using it.",
-    "primary": {
-      "label": "Start a project",
-      "href": "mailto:mtiifa@pm.me?subject=Project%20inquiry"
-    },
-    "secondary": {
-      "label": "View GitHub",
-      "href": "https://github.com/mtiifa"
-    },
-    "chips": [
-      "Full-stack development",
-      "Digital marketing",
-      "Front-end & performance",
-      "Growth & analytics"
-    ],
-    "tiles": [
-      {
-        "title": "Web applications",
-        "text": "Full-stack builds, from the database to the screen."
+    "hero": {
+      "status": "Available for freelance work",
+      "title": {
+        "lead": "I build web apps that ",
+        "mark": "work",
+        "tail": ", and the marketing that makes them matter."
       },
-      {
-        "title": "Front end & performance",
-        "text": "Quick on a phone, quick on a weak connection."
+      "sub": "I'm Mo'men, a PHP and Laravel developer in Alexandria, Egypt. I take a product from a rough idea to a working web application, then put it in front of the people who should be using it.",
+      "primary": {
+        "label": "Start a project",
+        "href": "mailto:mtiifa@pm.me?subject=Project%20inquiry"
       },
-      {
-        "title": "Marketing & growth",
-        "text": "Traffic, conversion and the numbers behind them."
-      }
-    ]
-  },
-  "about": {
-    "title": {
-      "lead": "A developer who reads the ",
-      "mark": "balance sheet"
-    },
-    "paragraphs": [
-      "I grew up in Alexandria and studied Accounting at the Faculty of Business, Alexandria University. That background still shapes how I build software: I think about cost, margin and outcome, not just the code that gets shipped.",
-      "Today I work as a full-stack developer with a digital marketing background. On the build side that means the front end, the back end and the data in between, from the first database table to the screen a customer actually touches. On the growth side it means looking at what happens after launch and changing what isn't working.",
-      "Most of my work is freelance: one client at a time, a clear scope, and something they can use at the end. I'm most interested in problems where the answer isn't obvious yet."
-    ],
-    "facts": [
-      {
-        "k": "Based in",
-        "v": "Alexandria, EG"
-      },
-      {
-        "k": "Focus",
-        "v": "Full-stack & growth"
-      },
-      {
-        "k": "Degree",
-        "v": "Accounting, AU"
-      },
-      {
-        "k": "Working as",
-        "v": "Freelancer"
-      },
-      {
-        "k": "Languages",
-        "v": "Arabic, English"
-      },
-      {
-        "k": "Reply time",
-        "v": "Within a day"
-      }
-    ]
-  },
-  "services": {
-    "kicker": "What I do",
-    "title": {
-      "lead": "Three things, done ",
-      "mark": "properly"
-    },
-    "intro": "Build the thing, make it quick, then find out whether anyone uses it. Most projects need all three.",
-    "items": [
-      {
-        "tag": "01 — Build",
-        "title": "Web applications",
-        "text": "Full-stack builds: the data model, the server side, and the interface on top of it. Made to keep working when real users show up.",
-        "bullets": [
-          "Database design and the API behind it",
-          "Accounts, roles and the parts only admins see",
-          "Code the next developer can read"
-        ]
-      },
-      {
-        "tag": "02 — Refine",
-        "title": "Front end & performance",
-        "text": "Interfaces that stay quick on a phone and a weak connection, work with one thumb, and stay easy for the next developer to change.",
-        "bullets": [
-          "Responsive layouts that hold up on small screens",
-          "Pages built to load fast, not just look fast",
-          "Clear structure and accessible markup"
-        ]
-      },
-      {
-        "tag": "03 — Grow",
-        "title": "Marketing & growth",
-        "text": "Analytics, search, campaigns and conversion work, judged by what comes back rather than by how many people saw it.",
-        "bullets": [
-          "Tracking set up so the numbers mean something",
-          "Search and paid campaigns tied to real goals",
-          "Reports you can read without a translator"
-        ]
-      }
-    ]
-  },
-  "projects": {
-    "enabled": true,
-    "kicker": "Work",
-    "title": {
-      "lead": "Selected ",
-      "mark": "work"
-    },
-    "intro": "Real projects only. Add them from the editing panel and they appear here.",
-    "items": []
-  },
-  "toolkit": {
-    "kicker": "Toolkit",
-    "title": {
-      "lead": "Build side, ",
-      "mark": "growth side"
-    },
-    "intro": "The work I take on, grouped the way I actually do it.",
-    "groups": [
-      {
-        "title": "Build",
-        "hint": "From the database to the last pixel.",
-        "chips": [
-          "Front-end development",
-          "Back-end development",
-          "API design & integration",
-          "Databases",
-          "Responsive UI",
-          "Performance",
-          "Maintainable code"
-        ]
-      },
-      {
-        "title": "Grow",
-        "hint": "Measured after launch, not guessed before it.",
-        "chips": [
-          "SEO",
-          "Analytics & tracking",
-          "Paid campaigns",
-          "Conversion optimization",
-          "ROI reporting"
-        ]
-      }
-    ]
-  },
-  "openTo": {
-    "kicker": "Open to",
-    "title": {
-      "lead": "The work I'm ",
-      "mark": "looking for"
-    },
-    "intro": "Straight from my own list, not a template.",
-    "items": [
-      "Web applications that stay maintainable as they grow",
-      "Projects that challenge the usual limits of what a small team can ship",
-      "Strategies and campaigns tied to business growth, not vanity numbers",
-      "New tools and techniques that make a product easier to use"
-    ]
-  },
-  "process": {
-    "kicker": "How I work",
-    "title": {
-      "lead": "Small steps, ",
-      "mark": "visible progress"
-    },
-    "intro": "You see something working early, not one big reveal at the end.",
-    "steps": [
-      {
-        "title": "Understand",
-        "text": "What the product is for, who uses it, and what success looks like in numbers."
-      },
-      {
-        "title": "Plan",
-        "text": "Scope, stack and milestones agreed before the first line of code."
-      },
-      {
-        "title": "Build",
-        "text": "Releases you can open and test, not a black box for weeks."
-      },
-      {
-        "title": "Measure",
-        "text": "After launch: what people use, what they ignore, what to fix next."
-      }
-    ]
-  },
-  "contact": {
-    "kicker": "Contact",
-    "title": {
-      "lead": "Have something to ",
-      "mark": "build?"
-    },
-    "text": "Tell me the short version: what it is, who it's for, and what has to happen for it to count as done. I'll reply with an honest read on whether I'm the right person for it.",
-    "email": "mtiifa@pm.me",
-    "whatsapp": "https://wa.me/mtiifa",
-    "telegram": "https://t.me/mtiifa",
-    "socials": [
-      {
-        "label": "WhatsApp · @mtiifa",
-        "href": "https://wa.me/mtiifa"
-      },
-      {
-        "label": "GitHub",
+      "secondary": {
+        "label": "View GitHub",
         "href": "https://github.com/mtiifa"
       },
-      {
-        "label": "X",
-        "href": "https://x.com/mtiifa"
+      "chips": [
+        "PHP & Laravel",
+        "Full-stack development",
+        "Digital marketing",
+        "Front-end & performance",
+        "Growth & analytics"
+      ],
+      "tiles": [
+        {
+          "title": "Web applications",
+          "text": "Full-stack builds, from the database to the screen."
+        },
+        {
+          "title": "Front end & performance",
+          "text": "Quick on a phone, quick on a weak connection."
+        },
+        {
+          "title": "Marketing & growth",
+          "text": "Traffic, conversion and the numbers behind them."
+        }
+      ]
+    },
+    "about": {
+      "title": {
+        "lead": "A developer who reads the ",
+        "mark": "balance sheet"
       },
-      {
-        "label": "Telegram",
-        "href": "https://t.me/mtiifa"
-      }
-    ]
+      "paragraphs": [
+        "I grew up in Alexandria and studied Accounting at the Faculty of Business, Alexandria University. That background still shapes how I build software: I think about cost, margin and outcome, not just the code that gets shipped.",
+        "Today I work as a full-stack developer with a digital marketing background. On the build side that means the front end, the back end and the data in between, from the first database table to the screen a customer actually touches. On the growth side it means looking at what happens after launch and changing what isn't working.",
+        "Most of my work is freelance: one client at a time, a clear scope, and something they can use at the end. I'm most interested in problems where the answer isn't obvious yet."
+      ],
+      "facts": [
+        {
+          "k": "Based in",
+          "v": "Alexandria, EG"
+        },
+        {
+          "k": "Focus",
+          "v": "Full-stack & growth"
+        },
+        {
+          "k": "Degree",
+          "v": "Accounting, AU"
+        },
+        {
+          "k": "Working as",
+          "v": "Freelancer"
+        },
+        {
+          "k": "Languages",
+          "v": "Arabic, English"
+        },
+        {
+          "k": "Reply time",
+          "v": "Within a day"
+        }
+      ]
+    },
+    "services": {
+      "kicker": "What I do",
+      "title": {
+        "lead": "Three things, done ",
+        "mark": "properly"
+      },
+      "intro": "Build the thing, make it quick, then find out whether anyone uses it. Most projects need all three.",
+      "items": [
+        {
+          "tag": "01 — Build",
+          "title": "Web applications",
+          "text": "Full-stack builds: the data model, the server side, and the interface on top of it. Made to keep working when real users show up.",
+          "bullets": [
+            "Database design and the API behind it",
+            "Accounts, roles and the parts only admins see",
+            "Code the next developer can read"
+          ]
+        },
+        {
+          "tag": "02 — Refine",
+          "title": "Front end & performance",
+          "text": "Interfaces that stay quick on a phone and a weak connection, work with one thumb, and stay easy for the next developer to change.",
+          "bullets": [
+            "Responsive layouts that hold up on small screens",
+            "Pages built to load fast, not just look fast",
+            "Clear structure and accessible markup"
+          ]
+        },
+        {
+          "tag": "03 — Grow",
+          "title": "Marketing & growth",
+          "text": "Analytics, search, campaigns and conversion work, judged by what comes back rather than by how many people saw it.",
+          "bullets": [
+            "Tracking set up so the numbers mean something",
+            "Search and paid campaigns tied to real goals",
+            "Reports you can read without a translator"
+          ]
+        }
+      ]
+    },
+    "projects": {
+      "enabled": true,
+      "kicker": "Work",
+      "title": {
+        "lead": "Selected ",
+        "mark": "work"
+      },
+      "intro": "Real projects only. Add them from the editing panel and they appear here.",
+      "items": []
+    },
+    "toolkit": {
+      "kicker": "Toolkit",
+      "title": {
+        "lead": "Build side, ",
+        "mark": "growth side"
+      },
+      "intro": "The work I take on, grouped the way I actually do it.",
+      "groups": [
+        {
+          "title": "Build",
+          "hint": "From the database to the last pixel.",
+          "chips": [
+            "PHP",
+            "Laravel",
+            "Front-end development",
+            "Back-end development",
+            "API design & integration",
+            "Databases",
+            "Responsive UI",
+            "Performance",
+            "Maintainable code"
+          ]
+        },
+        {
+          "title": "Grow",
+          "hint": "Measured after launch, not guessed before it.",
+          "chips": [
+            "SEO",
+            "Analytics & tracking",
+            "Paid campaigns",
+            "Conversion optimization",
+            "ROI reporting"
+          ]
+        }
+      ]
+    },
+    "openTo": {
+      "kicker": "Open to",
+      "title": {
+        "lead": "The work I'm ",
+        "mark": "looking for"
+      },
+      "intro": "Straight from my own list, not a template.",
+      "items": [
+        "Web applications that stay maintainable as they grow",
+        "Projects that challenge the usual limits of what a small team can ship",
+        "Strategies and campaigns tied to business growth, not vanity numbers",
+        "New tools and techniques that make a product easier to use"
+      ]
+    },
+    "process": {
+      "kicker": "How I work",
+      "title": {
+        "lead": "Small steps, ",
+        "mark": "visible progress"
+      },
+      "intro": "You see something working early, not one big reveal at the end.",
+      "steps": [
+        {
+          "title": "Understand",
+          "text": "What the product is for, who uses it, and what success looks like in numbers."
+        },
+        {
+          "title": "Plan",
+          "text": "Scope, stack and milestones agreed before the first line of code."
+        },
+        {
+          "title": "Build",
+          "text": "Releases you can open and test, not a black box for weeks."
+        },
+        {
+          "title": "Measure",
+          "text": "After launch: what people use, what they ignore, what to fix next."
+        }
+      ]
+    },
+    "contact": {
+      "kicker": "Contact",
+      "title": {
+        "lead": "Have something to ",
+        "mark": "build?"
+      },
+      "text": "Tell me the short version: what it is, who it's for, and what has to happen for it to count as done. I'll reply with an honest read on whether I'm the right person for it.",
+      "email": "mtiifa@pm.me",
+      "whatsapp": "https://wa.me/mtiifa",
+      "telegram": "https://t.me/mtiifa",
+      "socials": [
+        {
+          "label": "WhatsApp · @mtiifa",
+          "href": "https://wa.me/mtiifa"
+        },
+        {
+          "label": "GitHub",
+          "href": "https://github.com/mtiifa"
+        },
+        {
+          "label": "X",
+          "href": "https://x.com/mtiifa"
+        },
+        {
+          "label": "Telegram",
+          "href": "https://t.me/mtiifa"
+        }
+      ]
+    },
+    "footer": {
+      "left": "© 2026 Mo'men Tawfik · Alexandria, Egypt",
+      "right": "I code, and I know things."
+    }
   },
-  "footer": {
-    "left": "© 2026 Mo'men Tawfik · Alexandria, Egypt",
-    "right": "I code, and I know things."
+  "ar": {
+    "nav": {
+      "brand": "مؤمن توفيق",
+      "links": [
+        {
+          "label": "نبذة",
+          "href": "#about"
+        },
+        {
+          "label": "الخدمات",
+          "href": "#services"
+        },
+        {
+          "label": "المهارات",
+          "href": "#toolkit"
+        },
+        {
+          "label": "طريقة الشغل",
+          "href": "#process"
+        },
+        {
+          "label": "تواصل",
+          "href": "#contact"
+        }
+      ],
+      "cta": {
+        "label": "ابدأ مشروع",
+        "href": "mailto:mtiifa@pm.me?subject=Project%20inquiry"
+      }
+    },
+    "hero": {
+      "status": "متاح لمشاريع فريلانس",
+      "title": {
+        "lead": "بعمل تطبيقات ويب ",
+        "mark": "بتشتغل فعلاً",
+        "tail": "، والتسويق اللي يخليها توصل."
+      },
+      "sub": "أنا مؤمن، مطوّر PHP وLaravel في إسكندرية. باخد الفكرة من أولها لآخرها وأطلعلك تطبيق ويب شغال، وبعدين أحطه قدام الناس اللي المفروض تستخدمه.",
+      "primary": {
+        "label": "ابدأ مشروع",
+        "href": "mailto:mtiifa@pm.me?subject=Project%20inquiry"
+      },
+      "secondary": {
+        "label": "حسابي على GitHub",
+        "href": "https://github.com/mtiifa"
+      },
+      "chips": [
+        "PHP وLaravel",
+        "تطوير كامل",
+        "تسويق رقمي",
+        "الواجهة والسرعة",
+        "نمو وتحليلات"
+      ],
+      "tiles": [
+        {
+          "title": "تطبيقات ويب",
+          "text": "من الداتابيز لحد الشاشة اللي المستخدم بيشوفها."
+        },
+        {
+          "title": "الواجهة والسرعة",
+          "text": "سريع على الموبايل وعلى نت ضعيف."
+        },
+        {
+          "title": "تسويق ونمو",
+          "text": "زيارات وتحويلات والأرقام اللي وراهم."
+        }
+      ]
+    },
+    "about": {
+      "title": {
+        "lead": "مطوّر بيقرا ",
+        "mark": "الميزانية"
+      },
+      "paragraphs": [
+        "كبرت في إسكندرية ودرست محاسبة في كلية التجارة، جامعة الإسكندرية. الخلفية دي لسه بتأثر في طريقة شغلي: بفكر في التكلفة والهامش والنتيجة، مش بس في الكود اللي بيتسلّم.",
+        "دلوقتي بشتغل مطوّر full-stack وعندي خلفية في التسويق الرقمي. في البناء ده معناه الواجهة والسيرفر والداتا اللي بينهم، من أول جدول في الداتابيز لحد الشاشة اللي العميل بيلمسها. وفي النمو معناه أبص على اللي بيحصل بعد الإطلاق وأغيّر اللي مش شغال.",
+        "معظم شغلي فريلانس: عميل واحد في المرة، وشغل متفق عليه من الأول، وحاجة يستفيد بيها في الآخر. أكتر حاجة بتشدني المشاكل اللي لسه ملهاش إجابة واضحة."
+      ],
+      "facts": [
+        {
+          "k": "المكان",
+          "v": "إسكندرية، مصر"
+        },
+        {
+          "k": "التخصص",
+          "v": "تطوير كامل ونمو"
+        },
+        {
+          "k": "الدراسة",
+          "v": "محاسبة، جامعة إسكندرية"
+        },
+        {
+          "k": "طريقة الشغل",
+          "v": "فريلانس"
+        },
+        {
+          "k": "اللغات",
+          "v": "عربي، إنجليزي"
+        },
+        {
+          "k": "الرد",
+          "v": "خلال يوم"
+        }
+      ]
+    },
+    "services": {
+      "kicker": "بعمل إيه",
+      "title": {
+        "lead": "تلات حاجات، ",
+        "mark": "بتتعمل صح"
+      },
+      "intro": "ابني الحاجة، خليها سريعة، وبعدين اعرف حد بيستخدمها ولا لأ. معظم المشاريع محتاجة التلاتة.",
+      "items": [
+        {
+          "tag": "01 — البناء",
+          "title": "تطبيقات ويب",
+          "text": "شغل كامل: الداتا، والسيرفر، والواجهة اللي فوقهم. مبني إنه يفضل شغال لما المستخدمين الحقيقيين ييجوا.",
+          "bullets": [
+            "تصميم الداتابيز والـAPI اللي وراها",
+            "حسابات وصلاحيات والحتت اللي الأدمن بس بيشوفها",
+            "كود المطوّر اللي بعدي يقدر يقراه"
+          ]
+        },
+        {
+          "tag": "02 — التظبيط",
+          "title": "الواجهة والسرعة",
+          "text": "واجهات تفضل سريعة على الموبايل وعلى نت ضعيف، وتشتغل بإيد واحدة، وتفضل سهلة لأي مطوّر يعدّل فيها.",
+          "bullets": [
+            "تصميم بيتظبط على الشاشات الصغيرة",
+            "صفحات بتفتح بسرعة، مش بس شكلها سريع",
+            "ترتيب واضح وكود مفهوم"
+          ]
+        },
+        {
+          "tag": "03 — النمو",
+          "title": "تسويق ونمو",
+          "text": "تحليلات وسيو وحملات وتحسين تحويل، بتتقاس باللي راجع مش بعدد اللي شافوا.",
+          "bullets": [
+            "تتبع متظبط عشان الأرقام تبقى ليها معنى",
+            "حملات سيو وإعلانات مربوطة بأهداف حقيقية",
+            "تقارير تفهمها من غير وسيط"
+          ]
+        }
+      ]
+    },
+    "projects": {
+      "enabled": true,
+      "kicker": "شغل",
+      "title": {
+        "lead": "مختارات من ",
+        "mark": "الشغل"
+      },
+      "intro": "مشاريع حقيقية بس. ضيفها من لوحة التعديل وهتظهر هنا.",
+      "items": []
+    },
+    "toolkit": {
+      "kicker": "الأدوات",
+      "title": {
+        "lead": "ناحية البناء، ",
+        "mark": "ناحية النمو"
+      },
+      "intro": "الشغل اللي باخده، مرتب زي ما بنفذه فعلاً.",
+      "groups": [
+        {
+          "title": "البناء",
+          "hint": "من الداتابيز لآخر بكسل.",
+          "chips": [
+            "PHP",
+            "Laravel",
+            "تطوير الواجهة",
+            "تطوير السيرفر",
+            "تصميم وربط API",
+            "داتابيز",
+            "واجهات موبايل",
+            "السرعة",
+            "كود سهل الصيانة"
+          ]
+        },
+        {
+          "title": "النمو",
+          "hint": "بيتقاس بعد الإطلاق، مش بيتخمّن قبله.",
+          "chips": [
+            "SEO",
+            "تحليلات وتتبع",
+            "حملات مدفوعة",
+            "تحسين التحويل",
+            "تقارير العائد"
+          ]
+        }
+      ]
+    },
+    "openTo": {
+      "kicker": "جاهز لـ",
+      "title": {
+        "lead": "الشغل اللي ",
+        "mark": "بدور عليه"
+      },
+      "intro": "من قايمتي أنا، مش من قالب.",
+      "items": [
+        "تطبيقات ويب تفضل قابلة للصيانة وهي بتكبر",
+        "مشاريع بتدفع حدود اللي فريق صغير يقدر يعمله",
+        "شغل تسويق مربوط بنمو البيزنس مش بأرقام الشكل",
+        "أدوات وأساليب جديدة تخلي المنتج أسهل في الاستخدام"
+      ]
+    },
+    "process": {
+      "kicker": "بطريقة إيه",
+      "title": {
+        "lead": "خطوات صغيرة، ",
+        "mark": "وتقدّم باين"
+      },
+      "intro": "بتشوف حاجة شغالة بدري، مش مفاجأة واحدة في الآخر.",
+      "steps": [
+        {
+          "title": "الفهم",
+          "text": "المنتج ليه، مين اللي بيستخدمه، والنجاح شكله إيه بالأرقام."
+        },
+        {
+          "title": "التخطيط",
+          "text": "الشغل والتقنيات والمراحل بنتفق عليهم قبل أول سطر كود."
+        },
+        {
+          "title": "البناء",
+          "text": "إصدارات تفتحها وتجربها، مش صندوق مقفول لأسابيع."
+        },
+        {
+          "title": "القياس",
+          "text": "بعد الإطلاق: الناس بتستخدم إيه، وبتتجاهل إيه، وإيه اللي يتظبط بعد كده."
+        }
+      ]
+    },
+    "contact": {
+      "kicker": "تواصل",
+      "title": {
+        "lead": "عندك حاجة ",
+        "mark": "عايز تبنيها؟"
+      },
+      "text": "احكيلي الموضوع باختصار: إيه هو، ولمين، وإيه اللي لازم يحصل عشان يبقى خلص. هرد عليك بصراحة لو أنا الشخص المناسب له ولا لأ.",
+      "email": "mtiifa@pm.me",
+      "whatsapp": "https://wa.me/mtiifa",
+      "telegram": "https://t.me/mtiifa",
+      "socials": [
+        {
+          "label": "واتساب · @mtiifa",
+          "href": "https://wa.me/mtiifa"
+        },
+        {
+          "label": "GitHub",
+          "href": "https://github.com/mtiifa"
+        },
+        {
+          "label": "X",
+          "href": "https://x.com/mtiifa"
+        },
+        {
+          "label": "تيليجرام",
+          "href": "https://t.me/mtiifa"
+        }
+      ]
+    },
+    "footer": {
+      "left": "© 2026 مؤمن توفيق · إسكندرية، مصر",
+      "right": "بكتب كود، وبعرف حاجات."
+    }
   }
 }
