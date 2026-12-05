@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tefaalexandria.github.io/momen-portfolio/sitemap.xml
