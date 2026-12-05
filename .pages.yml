@@ -1,0 +1,205 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: site
+    label: Site content
+    type: file
+    path: content.json
+    fields:
+      - name: nav
+        label: Navigation bar
+        type: object
+        fields:
+          - { name: brand, label: Brand name, type: string }
+          - name: cta
+            label: Top button
+            type: object
+            fields:
+              - { name: label, label: Button text, type: string }
+              - { name: href, label: Button link, type: string }
+
+      - name: hero
+        label: Hero (top of page)
+        type: object
+        fields:
+          - { name: status, label: Status pill, type: string }
+          - name: title
+            label: Main headline
+            type: object
+            fields:
+              - { name: lead, label: Text before the highlighted word, type: string }
+              - { name: mark, label: Highlighted word, type: string }
+              - { name: tail, label: Text after the highlighted word, type: string }
+          - { name: sub, label: Paragraph under the headline, type: text }
+          - name: primary
+            label: Main button
+            type: object
+            fields:
+              - { name: label, label: Button text, type: string }
+              - { name: href, label: Button link, type: string }
+          - name: secondary
+            label: Second button
+            type: object
+            fields:
+              - { name: label, label: Button text, type: string }
+              - { name: href, label: Button link, type: string }
+          - { name: chips, label: Capability chips, type: string, list: true }
+          - name: tiles
+            label: Three cards under the hero
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: string }
+
+      - name: about
+        label: About section
+        type: object
+        fields:
+          - name: title
+            label: Heading
+            type: object
+            fields:
+              - { name: lead, label: Text before the highlighted word, type: string }
+              - { name: mark, label: Highlighted word, type: string }
+          - { name: paragraphs, label: Paragraphs, type: text, list: true }
+          - name: facts
+            label: Quick facts
+            type: object
+            list: true
+            fields:
+              - { name: k, label: Label, type: string }
+              - { name: v, label: Value, type: string }
+
+      - name: services
+        label: Services
+        type: object
+        fields:
+          - { name: kicker, label: Small label, type: string }
+          - name: title
+            label: Heading
+            type: object
+            fields:
+              - { name: lead, label: Text before the highlighted word, type: string }
+              - { name: mark, label: Highlighted word, type: string }
+          - { name: intro, label: Intro text, type: text }
+          - name: items
+            label: Service blocks
+            type: object
+            list: true
+            fields:
+              - { name: tag, label: Small tag (e.g. 01 — Build), type: string }
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: text }
+              - { name: bullets, label: Bullet points, type: string, list: true }
+
+      - name: projects
+        label: Work / projects
+        type: object
+        fields:
+          - { name: enabled, label: Show this section, type: boolean, default: true }
+          - { name: kicker, label: Small label, type: string }
+          - name: title
+            label: Heading
+            type: object
+            fields:
+              - { name: lead, label: Text before the highlighted word, type: string }
+              - { name: mark, label: Highlighted word, type: string }
+          - { name: intro, label: Intro text, type: text }
+          - name: items
+            label: Projects
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Project name, type: string }
+              - { name: text, label: Short description, type: text }
+              - { name: image, label: Screenshot or image, type: image }
+              - { name: link, label: Link to the project, type: string }
+              - { name: tags, label: Tags (e.g. Next.js, API), type: string, list: true }
+
+      - name: toolkit
+        label: Toolkit
+        type: object
+        fields:
+          - { name: kicker, label: Small label, type: string }
+          - name: title
+            label: Heading
+            type: object
+            fields:
+              - { name: lead, label: Text before the highlighted word, type: string }
+              - { name: mark, label: Highlighted word, type: string }
+          - { name: intro, label: Intro text, type: text }
+          - name: groups
+            label: Groups
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Group title, type: string }
+              - { name: hint, label: Group subtitle, type: string }
+              - { name: chips, label: Skills, type: string, list: true }
+
+      - name: openTo
+        label: Open to
+        type: object
+        fields:
+          - { name: kicker, label: Small label, type: string }
+          - name: title
+            label: Heading
+            type: object
+            fields:
+              - { name: lead, label: Text before the highlighted word, type: string }
+              - { name: mark, label: Highlighted word, type: string }
+          - { name: intro, label: Intro text, type: text }
+          - { name: items, label: Items, type: string, list: true }
+
+      - name: process
+        label: How I work
+        type: object
+        fields:
+          - { name: kicker, label: Small label, type: string }
+          - name: title
+            label: Heading
+            type: object
+            fields:
+              - { name: lead, label: Text before the highlighted word, type: string }
+              - { name: mark, label: Highlighted word, type: string }
+          - { name: intro, label: Intro text, type: text }
+          - name: steps
+            label: Steps
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Step title, type: string }
+              - { name: text, label: Step text, type: text }
+
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - { name: kicker, label: Small label, type: string }
+          - name: title
+            label: Heading
+            type: object
+            fields:
+              - { name: lead, label: Text before the highlighted word, type: string }
+              - { name: mark, label: Highlighted word, type: string }
+          - { name: text, label: Text, type: text }
+          - { name: email, label: Email address, type: string }
+          - { name: whatsapp, label: WhatsApp link, type: string }
+          - { name: telegram, label: Telegram link, type: string }
+          - name: socials
+            label: Social links
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: href, label: Link, type: string }
+
+      - name: footer
+        label: Footer
+        type: object
+        fields:
+          - { name: left, label: Left text, type: string }
+          - { name: right, label: Right text, type: string }
