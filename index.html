@@ -79,12 +79,17 @@
   }
   .brand{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:-.015em;font-size:15.5px;flex:none}
   .mark{width:30px;height:30px;border-radius:9px;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:800;letter-spacing:.02em}
-  nav.pill .links{display:none;gap:2px;margin-left:auto}
-  nav.pill .links a{font-size:14px;color:var(--muted);padding:8px 12px;border-radius:999px;transition:color .18s,background .18s}
+  nav.pill .links{display:flex;gap:2px;margin:6px 0 0;order:3;width:100%;overflow-x:auto;justify-content:flex-start;scrollbar-width:none;border-top:1px solid var(--line-2);padding-top:4px}
+  nav.pill .links::-webkit-scrollbar{display:none}
+  nav.pill .links a{font-size:14px;color:var(--muted);padding:8px 12px;border-radius:999px;transition:color .18s,background .18s;white-space:nowrap}
   nav.pill .links a:hover{color:var(--ink);background:rgba(10,10,10,.045)}
   .nav-right{margin-left:auto;display:flex;align-items:center;gap:8px}
+  @media(max-width:899px){
+    nav.pill{flex-wrap:wrap;border-radius:22px;padding:8px 12px}
+    nav.pill .links{order:3}
+  }
   @media(min-width:900px){
-    nav.pill .links{display:flex}
+    nav.pill .links{display:flex;margin:0 0 0 auto;width:auto;border-top:0;padding-top:0;overflow:visible}
     .nav-right{margin-left:6px}
   }
   .btn{
@@ -118,7 +123,7 @@
     line-height:1.04;letter-spacing:-.038em;font-weight:760;
   }
   h1 mark{
-    background:var(--blue-soft);color:inherit;padding:.02em .14em;border-radius:12px;
+    background:var(--blue-soft);color:inherit;padding:.02em .1em;border-radius:10px;
     -webkit-box-decoration-break:clone;box-decoration-break:clone
   }
   .hero p.sub{
@@ -187,7 +192,7 @@
   }
   h2{margin:0;font-size:clamp(1.7rem,4.6vw,2.7rem);line-height:1.1;letter-spacing:-.03em;font-weight:730}
   h2 mark{
-    background:var(--violet-soft);color:inherit;padding:.02em .14em;border-radius:12px;
+    background:var(--violet-soft);color:inherit;padding:.02em .1em;border-radius:10px;
     -webkit-box-decoration-break:clone;box-decoration-break:clone
   }
   .sec-head p{margin:14px 0 0;color:var(--muted);font-size:16px;line-height:1.6}
@@ -566,7 +571,7 @@
     <div class="wrap">
       <div class="contact rv">
         <p class="kicker">Contact</p>
-        <h2>Have something to <mark>build</mark>?</h2>
+        <h2>Have something to <mark>build?</mark></h2>
         <p>Tell me the short version: what it is, who it's for, and what has to happen for it to count as done. I'll reply with an honest read on whether I'm the right person for it.</p>
         <div class="row">
           <a class="btn btn-light" href="mailto:mtiifa@pm.me?subject=Project%20inquiry">mtiifa@pm.me</a>
