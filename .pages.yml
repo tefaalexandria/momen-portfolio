@@ -8,6 +8,26 @@ content:
     type: file
     path: content.json
     fields:
+      - name: theme
+        label: Colors and style
+        type: object
+        fields:
+          - { name: accent, label: Accent color (hex), type: string, default: '#2f6bff' }
+          - { name: accentDeep, label: Accent dark (hex), type: string, default: '#1c3fb8' }
+          - { name: accentSoft, label: Accent light (hex), type: string, default: '#e9efff' }
+          - { name: highlight, label: Highlighted word color (hex), type: string, default: '#efeaff' }
+          - { name: background, label: Page background (hex), type: string, default: '#f6f6f7' }
+          - { name: radius, label: Card corner radius (e.g. 28px), type: string, default: '28px' }
+
+      - name: layout
+        label: Section order
+        type: object
+        fields:
+          - name: sectionOrder
+            label: Order of the page sections (ids)
+            type: string
+            list: true
+
       - name: nav
         label: Navigation bar
         type: object
