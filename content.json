@@ -551,7 +551,7 @@
     }
   },
   "brand": {
-    "image": "images/logo-mark.svg",
-    "favicon": "images/favicon.svg"
+    "image": "",
+    "favicon": ""
   }
 }
