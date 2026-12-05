@@ -1,11 +1,13 @@
 {
   "theme": {
-    "accent": "#6b21c8",
-    "accentDeep": "#3f1078",
-    "accentSoft": "#f2eaff",
-    "highlight": "#fbeecd",
-    "background": "#f6f6f7",
-    "radius": "28px"
+    "accent": "#532a95",
+    "accentDeep": "#021a46",
+    "accentSoft": "#ede7f9",
+    "highlight": "#f0dfb8",
+    "background": "#f7f6f2",
+    "ink": "#0b1733",
+    "ink2": "#3a4763",
+    "radius": "26px"
   },
   "layout": {
     "sectionOrder": [
@@ -20,7 +22,7 @@
   },
   "en": {
     "nav": {
-      "brand": "Mo'men Tawfik",
+      "brand": "momen_",
       "cta": {
         "label": "Start a project",
         "href": "mailto:mtiifa@pm.me?subject=Project%20inquiry"
@@ -88,13 +90,13 @@
     },
     "about": {
       "title": {
-        "lead": "A developer who reads the ",
-        "mark": "balance sheet"
+        "lead": "A Developer Who Reads the ",
+        "mark": "Balance Sheet"
       },
       "paragraphs": [
-        "I grew up in Alexandria and studied Accounting at the Faculty of Business, Alexandria University. That background still shapes how I build software: I think about cost, margin and outcome, not just the code that gets shipped.",
-        "Today I work as a full-stack developer with a digital marketing background. On the build side that means the front end, the back end and the data in between, from the first database table to the screen a customer actually touches. On the growth side it means looking at what happens after launch and changing what isn't working.",
-        "Most of my work is freelance: one client at a time, a clear scope, and something they can use at the end. I'm most interested in problems where the answer isn't obvious yet."
+        "I grew up in Alexandria and studied Accounting at the Faculty of Business, Alexandria University. That background still shapes how I build software: I focus on cost, margins, and business outcomes—not just shipping code.",
+        "Today, I work as a full-stack developer with a background in digital marketing. On the engineering side, I handle everything from the front end and back end to the data in between—from the first database table to the screen a user actually touches. On the growth side, I track post-launch performance and iterate on whatever isn't moving the needle.",
+        "Most of my work is freelance: one client at a time, a clear scope, and a practical product ready to use at the end. I'm most drawn to complex problems where the solution isn't obvious yet."
       ],
       "facts": [
         {
@@ -170,7 +172,8 @@
         "lead": "Selected ",
         "mark": "work"
       },
-      "intro": "Real projects only. Add them from the editing panel and they appear here."
+      "intro": "Real projects only. Add them from the editing panel and they appear here.",
+      "items": []
     },
     "toolkit": {
       "kicker": "Toolkit",
@@ -284,7 +287,7 @@
   },
   "ar": {
     "nav": {
-      "brand": "مؤمن توفيق",
+      "brand": "momen_",
       "links": [
         {
           "label": "نبذة",
@@ -317,9 +320,9 @@
       "title": {
         "lead": "بعمل تطبيقات ويب ",
         "mark": "بتشتغل",
-        "tail": " وبعدين اوصله لكل الناس اللي المفروض تستخدمه."
+        "tail": " فعلاً، والتسويق اللي يخليها توصل."
       },
-      "sub": "أنا مؤمن، مطوّر PHP وLaravel في إسكندرية. باخد الفكرة من أولها لآخرها وأطلعلك تطبيق ويب يشتغل بفاعلية، وبعدين اوصله لكل الناس اللي المفروض تستخدمه.",
+      "sub": "أنا مؤمن، مطوّر PHP وLaravel في إسكندرية. باخد الفكرة من أولها لآخرها وأطلعلك تطبيق ويب شغال، وبعدين أحطه قدام الناس اللي المفروض تستخدمه.",
       "primary": {
         "label": "ابدأ مشروع",
         "href": "mailto:mtiifa@pm.me?subject=Project%20inquiry"
@@ -356,9 +359,9 @@
         "mark": "الميزانية"
       },
       "paragraphs": [
-        "كبرت في إسكندرية ودرست محاسبة في كلية التجارة، جامعة الإسكندرية. الخلفية دي لسه بتأثر في طريقة شغلي: بفكر في التكلفة والهامش والنتيجة، مش بس في الكود اللي بيتسلّم.",
-        "دلوقتي بشتغل مطوّر full-stack وعندي خلفية في التسويق الرقمي. في البناء ده معناه الواجهة والسيرفر والداتا اللي بينهم، من أول جدول في الداتابيز لحد الشاشة اللي العميل بيلمسها. وفي النمو معناه أبص على اللي بيحصل بعد الإطلاق وأغيّر اللي مش شغال.",
-        "معظم شغلي فريلانس: عميل واحد في المرة، وشغل متفق عليه من الأول، وحاجة يستفيد بيها في الآخر. أكتر حاجة بتشدني المشاكل اللي لسه ملهاش إجابة واضحة."
+        "كبرت في إسكندرية ودرست محاسبة في كلية التجارة، جامعة الإسكندرية. الخلفية دي لسه مأثرة في طريقة شغلي: ببص للتكلفة والهامش والنتيجة، مش بس للكود اللي بيتسلّم.",
+        "دلوقتي بشتغل مطوّر full-stack وعندي خلفية في التسويق الرقمي. في التطوير بشيل من الواجهة للسيرفر للداتا اللي بينهم، من أول جدول في الداتابيز لحد الشاشة اللي المستخدم بيلمسها. وفي النمو بتابع اللي بيحصل بعد الإطلاق وأعدّل اللي مش ماشي صح.",
+        "أغلب شغلي فريلانس: عميل واحد في المرة، وشغل واضح من الأول، وحاجة جاهزة للاستخدام في الآخر. أكتر اللي بيشدني المشاكل المعقدة اللي لسه ملهاش حل واضح."
       ],
       "facts": [
         {
@@ -434,7 +437,8 @@
         "lead": "مختارات من ",
         "mark": "الشغل"
       },
-      "intro": "مشاريع حقيقية بس. ضيفها من لوحة التعديل وهتظهر هنا."
+      "intro": "مشاريع حقيقية بس. ضيفها من لوحة التعديل وهتظهر هنا.",
+      "items": []
     },
     "toolkit": {
       "kicker": "الأدوات",
@@ -545,5 +549,9 @@
       "left": "© 2026 مؤمن توفيق · إسكندرية، مصر",
       "right": "بكتب كود، وبعرف حاجات."
     }
+  },
+  "brand": {
+    "image": "images/logo-mark.svg",
+    "favicon": "images/favicon.svg"
   }
 }
