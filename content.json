@@ -1,7 +1,29 @@
 {
+  "theme": {
+    "accent": "#2f6bff",
+    "accentDeep": "#1c3fb8",
+    "accentSoft": "#e9efff",
+    "highlight": "#efeaff",
+    "background": "#f6f6f7",
+    "radius": "28px"
+  },
+  "layout": {
+    "sectionOrder": [
+      "about",
+      "services",
+      "work",
+      "toolkit",
+      "open-to",
+      "process",
+      "contact"
+    ]
+  },
   "nav": {
     "brand": "Mo'men Tawfik",
-    "cta": { "label": "Start a project", "href": "mailto:mtiifa@pm.me?subject=Project%20inquiry" }
+    "cta": {
+      "label": "Start a project",
+      "href": "mailto:mtiifa@pm.me?subject=Project%20inquiry"
+    }
   },
   "hero": {
     "status": "Available for freelance work",
@@ -11,8 +33,14 @@
       "tail": ", and the marketing that makes them matter."
     },
     "sub": "I'm Mo'men, a full-stack developer in Alexandria, Egypt. I take a product from a rough idea to a working web application, then put it in front of the people who should be using it.",
-    "primary": { "label": "Start a project", "href": "mailto:mtiifa@pm.me?subject=Project%20inquiry" },
-    "secondary": { "label": "View GitHub", "href": "https://github.com/mtiifa" },
+    "primary": {
+      "label": "Start a project",
+      "href": "mailto:mtiifa@pm.me?subject=Project%20inquiry"
+    },
+    "secondary": {
+      "label": "View GitHub",
+      "href": "https://github.com/mtiifa"
+    },
     "chips": [
       "Full-stack development",
       "Digital marketing",
@@ -20,30 +48,63 @@
       "Growth & analytics"
     ],
     "tiles": [
-      { "title": "Web applications", "text": "Full-stack builds, from the database to the screen." },
-      { "title": "Front end & performance", "text": "Quick on a phone, quick on a weak connection." },
-      { "title": "Marketing & growth", "text": "Traffic, conversion and the numbers behind them." }
+      {
+        "title": "Web applications",
+        "text": "Full-stack builds, from the database to the screen."
+      },
+      {
+        "title": "Front end & performance",
+        "text": "Quick on a phone, quick on a weak connection."
+      },
+      {
+        "title": "Marketing & growth",
+        "text": "Traffic, conversion and the numbers behind them."
+      }
     ]
   },
   "about": {
-    "title": { "lead": "A developer who reads the ", "mark": "balance sheet" },
+    "title": {
+      "lead": "A developer who reads the ",
+      "mark": "balance sheet"
+    },
     "paragraphs": [
       "I grew up in Alexandria and studied Accounting at the Faculty of Business, Alexandria University. That background still shapes how I build software: I think about cost, margin and outcome, not just the code that gets shipped.",
       "Today I work as a full-stack developer with a digital marketing background. On the build side that means the front end, the back end and the data in between, from the first database table to the screen a customer actually touches. On the growth side it means looking at what happens after launch and changing what isn't working.",
       "Most of my work is freelance: one client at a time, a clear scope, and something they can use at the end. I'm most interested in problems where the answer isn't obvious yet."
     ],
     "facts": [
-      { "k": "Based in", "v": "Alexandria, EG" },
-      { "k": "Focus", "v": "Full-stack & growth" },
-      { "k": "Degree", "v": "Accounting, AU" },
-      { "k": "Working as", "v": "Freelancer" },
-      { "k": "Languages", "v": "Arabic, English" },
-      { "k": "Reply time", "v": "Within a day" }
+      {
+        "k": "Based in",
+        "v": "Alexandria, EG"
+      },
+      {
+        "k": "Focus",
+        "v": "Full-stack & growth"
+      },
+      {
+        "k": "Degree",
+        "v": "Accounting, AU"
+      },
+      {
+        "k": "Working as",
+        "v": "Freelancer"
+      },
+      {
+        "k": "Languages",
+        "v": "Arabic, English"
+      },
+      {
+        "k": "Reply time",
+        "v": "Within a day"
+      }
     ]
   },
   "services": {
     "kicker": "What I do",
-    "title": { "lead": "Three things, done ", "mark": "properly" },
+    "title": {
+      "lead": "Three things, done ",
+      "mark": "properly"
+    },
     "intro": "Build the thing, make it quick, then find out whether anyone uses it. Most projects need all three.",
     "items": [
       {
@@ -81,30 +142,53 @@
   "projects": {
     "enabled": true,
     "kicker": "Work",
-    "title": { "lead": "Selected ", "mark": "work" },
+    "title": {
+      "lead": "Selected ",
+      "mark": "work"
+    },
     "intro": "Real projects only. Add them from the editing panel and they appear here.",
     "items": []
   },
   "toolkit": {
     "kicker": "Toolkit",
-    "title": { "lead": "Build side, ", "mark": "growth side" },
+    "title": {
+      "lead": "Build side, ",
+      "mark": "growth side"
+    },
     "intro": "The work I take on, grouped the way I actually do it.",
     "groups": [
       {
         "title": "Build",
         "hint": "From the database to the last pixel.",
-        "chips": ["Front-end development", "Back-end development", "API design & integration", "Databases", "Responsive UI", "Performance", "Maintainable code"]
+        "chips": [
+          "Front-end development",
+          "Back-end development",
+          "API design & integration",
+          "Databases",
+          "Responsive UI",
+          "Performance",
+          "Maintainable code"
+        ]
       },
       {
         "title": "Grow",
         "hint": "Measured after launch, not guessed before it.",
-        "chips": ["SEO", "Analytics & tracking", "Paid campaigns", "Conversion optimization", "ROI reporting"]
+        "chips": [
+          "SEO",
+          "Analytics & tracking",
+          "Paid campaigns",
+          "Conversion optimization",
+          "ROI reporting"
+        ]
       }
     ]
   },
   "openTo": {
     "kicker": "Open to",
-    "title": { "lead": "The work I'm ", "mark": "looking for" },
+    "title": {
+      "lead": "The work I'm ",
+      "mark": "looking for"
+    },
     "intro": "Straight from my own list, not a template.",
     "items": [
       "Web applications that stay maintainable as they grow",
@@ -115,27 +199,57 @@
   },
   "process": {
     "kicker": "How I work",
-    "title": { "lead": "Small steps, ", "mark": "visible progress" },
+    "title": {
+      "lead": "Small steps, ",
+      "mark": "visible progress"
+    },
     "intro": "You see something working early, not one big reveal at the end.",
     "steps": [
-      { "title": "Understand", "text": "What the product is for, who uses it, and what success looks like in numbers." },
-      { "title": "Plan", "text": "Scope, stack and milestones agreed before the first line of code." },
-      { "title": "Build", "text": "Releases you can open and test, not a black box for weeks." },
-      { "title": "Measure", "text": "After launch: what people use, what they ignore, what to fix next." }
+      {
+        "title": "Understand",
+        "text": "What the product is for, who uses it, and what success looks like in numbers."
+      },
+      {
+        "title": "Plan",
+        "text": "Scope, stack and milestones agreed before the first line of code."
+      },
+      {
+        "title": "Build",
+        "text": "Releases you can open and test, not a black box for weeks."
+      },
+      {
+        "title": "Measure",
+        "text": "After launch: what people use, what they ignore, what to fix next."
+      }
     ]
   },
   "contact": {
     "kicker": "Contact",
-    "title": { "lead": "Have something to ", "mark": "build?" },
+    "title": {
+      "lead": "Have something to ",
+      "mark": "build?"
+    },
     "text": "Tell me the short version: what it is, who it's for, and what has to happen for it to count as done. I'll reply with an honest read on whether I'm the right person for it.",
     "email": "mtiifa@pm.me",
     "whatsapp": "https://wa.me/mtiifa",
     "telegram": "https://t.me/mtiifa",
     "socials": [
-      { "label": "WhatsApp · @mtiifa", "href": "https://wa.me/mtiifa" },
-      { "label": "GitHub", "href": "https://github.com/mtiifa" },
-      { "label": "X", "href": "https://x.com/mtiifa" },
-      { "label": "Telegram", "href": "https://t.me/mtiifa" }
+      {
+        "label": "WhatsApp · @mtiifa",
+        "href": "https://wa.me/mtiifa"
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/mtiifa"
+      },
+      {
+        "label": "X",
+        "href": "https://x.com/mtiifa"
+      },
+      {
+        "label": "Telegram",
+        "href": "https://t.me/mtiifa"
+      }
     ]
   },
   "footer": {
